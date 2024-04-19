@@ -26,10 +26,10 @@ To change the body of the dialogue or the options available to the player, head 
 
 ![image](https://github.com/ID274/com.id274.adventuregametoolkit/assets/158279241/1e428557-30c0-4dd2-bea0-b9dadc3a331b)
 
-
-
 Corresponding Scripts:
 * DialogueScript.cs
+
+
 
 **Inventory System**
 
@@ -44,6 +44,8 @@ Corresponding Scripts:
 * ItemPickup.cs
 * InventoryManager.cs
 
+
+
 **Physics Puzzle**
 
 The physics-puzzle revolves around using the "a" and "d" keys on the keyboard to rotate a maze. This will allow the ball to pass through the maze, and complete the corresponding quest when it collides with the finish line. In the sample scene, it is accessed by going through the door after receiving a quest to complete the physics puzzle.
@@ -55,6 +57,8 @@ The physics-puzzle revolves around using the "a" and "d" keys on the keyboard to
 Corresponding Scripts:
 * PuzzleDoor.cs
 * PuzzleScript.cs
+
+
 
 **Quest System**
 
@@ -71,6 +75,8 @@ Corresponding Scripts:
 * Quest.cs
 * QuestManager.cs
 
+
+
 **Map Generation System**
 
 The map generation system creates a random tilemap based on set values in the inspector at runtime. This is not included in the sample scene as it is a completely optional system. It uses values mapHeight and mapWidth, as well as the boolean spawnPlants to determine the dimensions, as well as whether to spawn trees and bushes. You can also add ground/water tiles by assigning them in the "Prefabs" section in the inspector. All objects in the prefabs section have the same chance of spawning, so you can alter the tilemap's chances of spawning for example water tiles to be higher, by assigning it multiple times in the array. This system relies on the MapMesh script, which will generate a navmesh at runtime to allow proper obstacles and navigation for the player. The PlantScript is in charge of handling the plants spawning, but is completely optional.
@@ -86,12 +92,12 @@ Corresponding Scripts:
 * PlantScript.cs
 
 
+
 **Player Controls**
 
 The toolkit features point and click controls by using NavMesh. This allows for automatic obstacle detection and avoidance. The player will move to wherever the player clicks with the left mouse button, as long as there is a NavMesh there and a path to get there. It will avoid obstacles like trees and water, and will not walk off the map. The movement is disabled if the player is engaging in dialogue with an NPC, but other menus can be assigned in the inspector to work the same - the inspector will check if they are enabled in the hierarchy, and if they are, disable the point and click movement.
 
 ![image](https://github.com/ID274/com.id274.adventuregametoolkit/assets/158279241/795cc7b3-a1be-4628-ab8e-fde38790aad1)
-
 
 Corresponding Scripts:
 * PlayerMovement.cs

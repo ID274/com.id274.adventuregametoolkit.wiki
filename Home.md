@@ -1,4 +1,5 @@
-# _**Adventure Game Toolkit \nUser Guide**_
+# _**Adventure Game Toolkit**_
+# _**User Guide**_
 
 **Features:**
 
